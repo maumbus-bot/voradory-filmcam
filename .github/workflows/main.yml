@@ -11,14 +11,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      # v1.1: download the new APK from the temporary host, verify MD5, then commit it to the repository.
+      # v1.2: download the new APK from the temporary host, verify MD5, then commit it to the repository.
       - name: Download and commit APK
         run: |
-          curl -sSL -X POST -o VORADORY-FilmCam-debug.apk "https://temp.sh/yQsfp/VORADORY-FilmCam-debug.apk"
-          echo "dd9d32dc864271ac1bd16042353a3f61  VORADORY-FilmCam-debug.apk" | md5sum -c -
+          curl -sSL -X POST -o VORADORY-FilmCam-debug.apk "https://temp.sh/FFOEV/VORADORY-FilmCam-debug.apk"
+          echo "630bf567240fef6a2a00f4ae5f6f15ca  VORADORY-FilmCam-debug.apk" | md5sum -c -
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add VORADORY-FilmCam-debug.apk
-          git commit -m "Update VORADORY FilmCam APK to v1.1 (versionCode 2)"
+          git commit -m "Update VORADORY FilmCam APK to v1.2 (versionCode 3)"
           git push
-
