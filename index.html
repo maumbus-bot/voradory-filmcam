@@ -19,12 +19,12 @@
     color: #d9b25f; border: 1px solid #6b5627; border-radius: 999px; padding: 5px 12px; margin-bottom: 18px;
   }
   h1 { font-size: 30px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -.01em; }
-  h1 span { color: #d9b25f; }
-  p.sub { color: #a9a498; font-size: 15px; line-height: 1.6; margin: 0 0 28px; }
+  h1 span { color: #d9b25f; }  p.sub { color: #a9a498; font-size: 15px; line-height: 1.6; margin: 0 0 28px; }
   a.apk {
     display: flex; align-items: center; justify-content: center; gap: 12px;
     width: 100%; padding: 20px 18px; border-radius: 16px; text-decoration: none;
-    background: #d9b25f; color: #1a1710; font-size: 19px; font-weight: 800; letter-spacing: -.01em;    box-shadow: 0 10px 30px rgba(217, 178, 95, .22);
+    background: #d9b25f; color: #1a1710; font-size: 19px; font-weight: 800; letter-spacing: -.01em;
+    box-shadow: 0 10px 30px rgba(217, 178, 95, .22);
   }
   a.apk:active { transform: scale(.985); }
   a.apk small { display: block; font-size: 12px; font-weight: 600; opacity: .72; margin-top: 2px; }
@@ -32,8 +32,7 @@
   .meta { text-align: center; color: #777365; font-size: 12.5px; margin: 12px 0 30px; }
   .meta code { color: #b9b3a4; }
   section { background: #1a1916; border: 1px solid #2c2a25; border-radius: 16px; padding: 18px 18px 14px; margin-bottom: 14px; }
-  h2 { font-size: 14px; letter-spacing: .06em; color: #d9b25f; margin: 0 0 10px; }
-  ol { margin: 0; padding-left: 20px; color: #cfcabd; font-size: 14.5px; line-height: 1.75; }
+  h2 { font-size: 14px; letter-spacing: .06em; color: #d9b25f; margin: 0 0 10px; }  ol { margin: 0; padding-left: 20px; color: #cfcabd; font-size: 14.5px; line-height: 1.75; }
   ol b { color: #f3efe6; }
   ul.presets { list-style: none; margin: 0; padding: 0; font-size: 14px; color: #cfcabd; line-height: 1.9; }
   ul.presets li span { display: inline-block; min-width: 44px; color: #d9b25f; font-weight: 700; }
@@ -45,11 +44,12 @@
 <main>
   <div class="badge">VORADORY FilmCam</div>
   <h1>후지 필름 감성 카메라<br><span>VORADORY FilmCam</span></h1>
-  <p class="sub">갤럭시 Z 폴드7용 실시간 필름 시뮬레이션 카메라 앱. 뷰파인더에 필름 셰이더가 바로 입혀지고, 셔터를 누르면 그 색감 그대로 갤러리에 저장됩니다.</p>  <a class="apk" href="./VORADORY-FilmCam-debug.apk" download="VORADORY-FilmCam-debug.apk">
+  <p class="sub">갤럭시 Z 폴드7용 실시간 필름 시뮬레이션 카메라 앱. 뷰파인더에 필름 셰이더가 바로 입혀지고, 셔터를 누르면 그 색감 그대로 갤러리에 저장됩니다.</p>
+
+  <a class="apk" href="./VORADORY-FilmCam-debug.apk" download="VORADORY-FilmCam-debug.apk">
     <span class="ico">⬇</span>
-    <span>APK 다운로드<small>VORADORY-FilmCam-debug.apk · 6.8 MB · Android 8.0+</small></span>
-  </a>
-  <div class="meta">Debug 서명 빌드 · <code>com.voradory.filmcam</code></div>
+    <span>APK 다운로드<small>v1.1 · VORADORY-FilmCam-debug.apk · 6.9 MB · Android 8.0+</small></span>
+  </a>  <div class="meta">v1.1 (versionCode 2) · Debug 서명 빌드 · <code>com.voradory.filmcam</code></div>
 
   <section>
     <h2>설치 방법</h2>
@@ -57,6 +57,7 @@
       <li>위 <b>APK 다운로드</b> 버튼을 눌러 파일을 받으세요.</li>
       <li>다운로드 목록에서 파일을 눌러 설치합니다.</li>
       <li>처음 설치 시 <b>출처를 알 수 없는 앱 허용</b>을 한 번 켜 주세요.</li>
+      <li>이미 이전 버전이 설치돼 있다면 <b>기존 앱을 먼저 삭제</b>한 뒤 설치하세요 (v1.1은 새 디버그 서명이라 덮어쓰기 설치 불가 · 저장한 사진은 Pictures/VORADORY FilmCam에 그대로 남습니다).</li>
       <li>카메라 권한을 허용하면 바로 촬영할 수 있습니다.</li>
     </ol>
   </section>
@@ -75,8 +76,8 @@
   <section>
     <h2>주요 기능</h2>
     <ol>
-      <li>후면 1x · 4:3 · <b>-0.3EV</b> 기본 세팅</li>
-      <li>뷰파인더 <b>길게 누르기</b>로 원본(Before) 비교</li>
+      <li>후면 1x · 4:3 · <b>0.0EV</b> 기본 세팅 (v1.1에서 −0.3EV → 0.0EV)</li>
+      <li>뷰파인더 <b>[필터 ON / 원본] 원탭 토글</b> — 길게 누르기로도 원본 비교</li>      <li>저조도 실내에서도 뷰파인더가 어둡게 죽지 않는 <b>프리뷰 암부 리프트</b> (v1.1)</li>
       <li>탭 투 포커스, EV · 강도 · 그레인 슬라이더</li>
       <li>촬영 시 풀 해상도 JPG를 <b>Pictures/VORADORY FilmCam</b>에 저장</li>
     </ol>
@@ -88,6 +89,7 @@
 </main>
 </body>
 </html>
+
 
 
 
