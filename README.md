@@ -10,9 +10,16 @@ APK 직접 링크: https://maumbus-bot.github.io/voradory-filmcam/VORADORY-FilmC
 
 GitHub Raw: https://github.com/maumbus-bot/voradory-filmcam/raw/main/VORADORY-FilmCam-debug.apk
 
+## v1.1 변경 사항
+
+- 저조도 실내에서 뷰파인더(프리뷰)가 지나치게 어둡게 죽던 문제 수정: 기본 EV 0.0EV, 셰이더 암부 크러시 방지, 프리뷰 전용 저조도 암부 리프트
+- VD 04 Velvia Vivid · VD 01 Classic Negative 노출/대비/블랙 수치 완화
+- 뷰파인더 우측 상단 원탭 [필터 ON / 원본] 토글 추가
+- versionCode 2 · versionName 1.1
+
 ## 사양
 
-패키지 `com.voradory.filmcam` · Android 8.0+ (minSdk 26) · targetSdk 35 · 6.8 MB (7,110,599 bytes) · debug 서명 · MD5 `eede351f97fce8e55dbbd1e954954adb`
+패키지 `com.voradory.filmcam` · v1.1 (versionCode 2) · Android 8.0+ (minSdk 26) · targetSdk 35 · 6.9 MB (7,129,782 bytes) · debug 서명 · MD5 `dd9d32dc864271ac1bd16042353a3f61`
 
 ## 필름 프리셋 5종
 
@@ -21,3 +28,6 @@ VD 01 Classic Negative · VD 02 Classic Chrome · VD 03 Portra 400 · VD 04 Velv
 ## 설치
 
 APK를 폰 크롬에서 내려받아 누른 뒤, 처음 설치 시 '출처를 알 수 없는 앱 허용'을 한 번 켜고 카메라 권한을 허용하면 바로 촬영할 수 있습니다.
+
+이전 버전(v1.0)이 설치돼 있으면 새 디버그 서명이 달라 덮어쓰기 설치가 거부됩니다. 기존 앱을 삭제한 뒤 설치하세요(사진은 Pictures/VORADORY FilmCam에 그대로 남습니다).
+
