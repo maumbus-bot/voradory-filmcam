@@ -1,0 +1,23 @@
+name: Add FilmCam APK
+on:
+  push:
+    branches: [main]
+    paths: [".github/workflows/main.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  add-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Download the APK from the temporary host, verify MD5, then commit it to the repository.
+      - name: Download and commit APK
+        run: |
+          curl -sSL -X POST -o VORADORY-FilmCam-debug.apk "https://temp.sh/MnQez/VORADORY-FilmCam-debug.apk"
+          echo "eede351f97fce8e55dbbd1e954954adb  VORADORY-FilmCam-debug.apk" | md5sum -c -
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add VORADORY-FilmCam-debug.apk
+          git commit -m "Add VORADORY FilmCam debug APK"
+          git push
